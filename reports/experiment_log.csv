@@ -1,0 +1,581 @@
+exp_id,stage,model,params,split,metric,value
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",val,macro_f1,0.4841
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",val,accuracy,0.4896
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",val,qwk,0.444
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",val,recall_unsuitable,0.6963
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",val,recall_partial,0.3606
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",val,recall_suitable,0.4483
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",val,score_mae,19.6728
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_seen,macro_f1,0.4873
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_seen,accuracy,0.4774
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_seen,qwk,0.4615
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_seen,recall_unsuitable,0.5297
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_seen,recall_partial,0.3052
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_seen,recall_suitable,0.736
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_seen,score_mae,19.9126
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_unseen,macro_f1,0.3087
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_unseen,accuracy,0.3148
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_unseen,qwk,0.2785
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_unseen,recall_unsuitable,0.3698
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_unseen,recall_partial,0.0233
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_unseen,recall_suitable,0.9955
+baseline: TF-IDF threshold,baseline,baseline: TF-IDF threshold,"{""t1"": 25, ""t2"": 45}",test_unseen,score_mae,33.9243
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},val,macro_f1,0.9814
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},val,accuracy,0.9809
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},val,qwk,0.9816
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},val,recall_unsuitable,0.9738
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},val,recall_partial,0.9777
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},val,recall_suitable,1.0
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},val,score_mae,2.937
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_seen,macro_f1,0.981
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_seen,accuracy,0.9792
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_seen,qwk,0.9811
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_seen,recall_unsuitable,0.9752
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_seen,recall_partial,0.9719
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_seen,recall_suitable,1.0
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_seen,score_mae,3.254
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_unseen,macro_f1,0.96
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_unseen,accuracy,0.9547
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_unseen,qwk,0.9544
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_unseen,recall_unsuitable,0.9365
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_unseen,recall_partial,0.9535
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_unseen,recall_suitable,0.9955
+"baseline: hand formula (rubric weights, no noise)",baseline,"baseline: hand formula (rubric weights, no noise)",{},test_unseen,score_mae,3.3103
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},val,macro_f1,0.749
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},val,accuracy,0.7431
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},val,qwk,0.773
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},val,recall_unsuitable,0.6649
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},val,recall_partial,0.6877
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},val,recall_suitable,1.0
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},val,score_mae,4.78
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_seen,macro_f1,0.7803
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_seen,accuracy,0.7743
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_seen,qwk,0.8075
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_seen,recall_unsuitable,0.703
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_seen,recall_partial,0.7189
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_seen,recall_suitable,1.0
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_seen,score_mae,4.6977
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_unseen,macro_f1,0.7635
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_unseen,accuracy,0.7609
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_unseen,qwk,0.78
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_unseen,recall_unsuitable,0.6958
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_unseen,recall_partial,0.7243
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_unseen,recall_suitable,0.9955
+"baseline: hand formula, no caps",baseline,"baseline: hand formula, no caps",{},test_unseen,score_mae,4.7009
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},val,macro_f1,0.9829
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},val,accuracy,0.9826
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},val,qwk,0.9833
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},val,recall_unsuitable,0.9791
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},val,recall_partial,0.9777
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},val,recall_suitable,1.0
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},val,score_mae,2.8476
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_seen,macro_f1,0.9825
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_seen,accuracy,0.9809
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_seen,qwk,0.9828
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_seen,recall_unsuitable,0.9851
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_seen,recall_partial,0.9679
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_seen,recall_suitable,1.0
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_seen,score_mae,3.1267
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_unseen,macro_f1,0.9627
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_unseen,accuracy,0.9578
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_unseen,qwk,0.9578
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_unseen,recall_unsuitable,0.954
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_unseen,recall_partial,0.9468
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_unseen,recall_suitable,0.9955
+reference: noise-free rubric on TRUE structure,reference,reference: noise-free rubric on TRUE structure,{},test_unseen,score_mae,3.1059
+logreg,grid,logreg,"{""C"": 0.1}",val,macro_f1,0.9345
+logreg,grid,logreg,"{""C"": 0.1}",val,accuracy,0.9253
+logreg,grid,logreg,"{""C"": 0.1}",val,qwk,0.9316
+logreg,grid,logreg,"{""C"": 0.1}",val,recall_unsuitable,1.0
+logreg,grid,logreg,"{""C"": 0.1}",val,recall_partial,0.8401
+logreg,grid,logreg,"{""C"": 0.1}",val,recall_suitable,1.0
+logreg,grid,logreg,"{""C"": 0.1}",val,score_mae,16.78
+logreg,grid,logreg,"{""C"": 1.0}",val,macro_f1,0.9526
+logreg,grid,logreg,"{""C"": 1.0}",val,accuracy,0.9462
+logreg,grid,logreg,"{""C"": 1.0}",val,qwk,0.9498
+logreg,grid,logreg,"{""C"": 1.0}",val,recall_unsuitable,0.9948
+logreg,grid,logreg,"{""C"": 1.0}",val,recall_partial,0.8885
+logreg,grid,logreg,"{""C"": 1.0}",val,recall_suitable,1.0
+logreg,grid,logreg,"{""C"": 1.0}",val,score_mae,18.2238
+logreg,grid,logreg,"{""C"": 10.0}",val,macro_f1,0.952
+logreg,grid,logreg,"{""C"": 10.0}",val,accuracy,0.9462
+logreg,grid,logreg,"{""C"": 10.0}",val,qwk,0.9496
+logreg,grid,logreg,"{""C"": 10.0}",val,recall_unsuitable,0.9948
+logreg,grid,logreg,"{""C"": 10.0}",val,recall_partial,0.8922
+logreg,grid,logreg,"{""C"": 10.0}",val,recall_suitable,0.9914
+logreg,grid,logreg,"{""C"": 10.0}",val,score_mae,18.7168
+rf,grid,rf,"{""min_samples_leaf"": 1}",val,macro_f1,0.8737
+rf,grid,rf,"{""min_samples_leaf"": 1}",val,accuracy,0.8854
+rf,grid,rf,"{""min_samples_leaf"": 1}",val,qwk,0.8812
+rf,grid,rf,"{""min_samples_leaf"": 1}",val,recall_unsuitable,0.9424
+rf,grid,rf,"{""min_samples_leaf"": 1}",val,recall_partial,0.9294
+rf,grid,rf,"{""min_samples_leaf"": 1}",val,recall_suitable,0.6897
+rf,grid,rf,"{""min_samples_leaf"": 1}",val,score_mae,13.0113
+rf,grid,rf,"{""min_samples_leaf"": 5}",val,macro_f1,0.8737
+rf,grid,rf,"{""min_samples_leaf"": 5}",val,accuracy,0.8854
+rf,grid,rf,"{""min_samples_leaf"": 5}",val,qwk,0.8812
+rf,grid,rf,"{""min_samples_leaf"": 5}",val,recall_unsuitable,0.9424
+rf,grid,rf,"{""min_samples_leaf"": 5}",val,recall_partial,0.9294
+rf,grid,rf,"{""min_samples_leaf"": 5}",val,recall_suitable,0.6897
+rf,grid,rf,"{""min_samples_leaf"": 5}",val,score_mae,13.0863
+rf,grid,rf,"{""min_samples_leaf"": 20}",val,macro_f1,0.8657
+rf,grid,rf,"{""min_samples_leaf"": 20}",val,accuracy,0.8785
+rf,grid,rf,"{""min_samples_leaf"": 20}",val,qwk,0.8738
+rf,grid,rf,"{""min_samples_leaf"": 20}",val,recall_unsuitable,0.9424
+rf,grid,rf,"{""min_samples_leaf"": 20}",val,recall_partial,0.9219
+rf,grid,rf,"{""min_samples_leaf"": 20}",val,recall_suitable,0.6724
+rf,grid,rf,"{""min_samples_leaf"": 20}",val,score_mae,13.1823
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 2}",val,macro_f1,0.9599
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 2}",val,accuracy,0.9549
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 2}",val,qwk,0.9576
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 2}",val,recall_unsuitable,0.9948
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 2}",val,recall_partial,0.9071
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 2}",val,recall_suitable,1.0
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 2}",val,score_mae,18.6788
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 3}",val,macro_f1,0.9701
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 3}",val,accuracy,0.967
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 3}",val,qwk,0.9687
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_unsuitable,0.9895
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_partial,0.9368
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_suitable,1.0
+hgb,grid,hgb,"{""learning_rate"": 0.1, ""max_depth"": 3}",val,score_mae,18.7306
+hgb,grid,hgb,"{""learning_rate"": 0.05, ""max_depth"": 3}",val,macro_f1,0.9599
+hgb,grid,hgb,"{""learning_rate"": 0.05, ""max_depth"": 3}",val,accuracy,0.9549
+hgb,grid,hgb,"{""learning_rate"": 0.05, ""max_depth"": 3}",val,qwk,0.9576
+hgb,grid,hgb,"{""learning_rate"": 0.05, ""max_depth"": 3}",val,recall_unsuitable,0.9948
+hgb,grid,hgb,"{""learning_rate"": 0.05, ""max_depth"": 3}",val,recall_partial,0.9071
+hgb,grid,hgb,"{""learning_rate"": 0.05, ""max_depth"": 3}",val,recall_suitable,1.0
+hgb,grid,hgb,"{""learning_rate"": 0.05, ""max_depth"": 3}",val,score_mae,18.513
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",val,macro_f1,0.9526
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",val,accuracy,0.9462
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",val,qwk,0.9498
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",val,recall_unsuitable,0.9948
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",val,recall_partial,0.8885
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",val,recall_suitable,1.0
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",val,score_mae,18.2238
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_seen,macro_f1,0.9409
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_seen,accuracy,0.934
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_seen,qwk,0.9416
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_seen,recall_unsuitable,0.9802
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_seen,recall_partial,0.8755
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_seen,recall_suitable,0.976
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_seen,score_mae,17.6477
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_unseen,macro_f1,0.9401
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_unseen,accuracy,0.9336
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_unseen,qwk,0.9329
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_unseen,recall_unsuitable,0.9475
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_unseen,recall_partial,0.9203
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_unseen,recall_suitable,0.9412
+Logistic Regression (ordinal),final,Logistic Regression (ordinal),"{""C"": 1.0}",test_unseen,score_mae,16.0626
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",val,macro_f1,0.9443
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",val,accuracy,0.9392
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",val,qwk,0.9438
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",val,recall_unsuitable,0.9948
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",val,recall_partial,0.8736
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",val,recall_suitable,1.0
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",val,score_mae,18.2962
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_seen,macro_f1,0.9292
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_seen,accuracy,0.9236
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_seen,qwk,0.9329
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_seen,recall_unsuitable,0.9752
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_seen,recall_partial,0.8554
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_seen,recall_suitable,0.976
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_seen,score_mae,17.7451
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_unseen,macro_f1,0.932
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_unseen,accuracy,0.9266
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_unseen,qwk,0.9262
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_unseen,recall_unsuitable,0.9409
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_unseen,recall_partial,0.9103
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_unseen,recall_suitable,0.9412
+"Logistic Regression (ordinal), ML only",final,"Logistic Regression (ordinal), ML only","{""C"": 1.0}",test_unseen,score_mae,16.0916
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",val,macro_f1,0.8737
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",val,accuracy,0.8854
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",val,qwk,0.8812
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",val,recall_unsuitable,0.9424
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",val,recall_partial,0.9294
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",val,recall_suitable,0.6897
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",val,score_mae,13.0113
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_seen,macro_f1,0.8623
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_seen,accuracy,0.8681
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_seen,qwk,0.8734
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_seen,recall_unsuitable,0.9505
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_seen,recall_partial,0.8835
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_seen,recall_suitable,0.704
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_seen,score_mae,13.0495
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_unseen,macro_f1,0.8429
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_unseen,accuracy,0.8656
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_unseen,qwk,0.8518
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_unseen,recall_unsuitable,0.9256
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_unseen,recall_partial,0.9153
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_unseen,recall_suitable,0.6063
+Random Forest (ordinal),final,Random Forest (ordinal),"{""min_samples_leaf"": 1}",test_unseen,score_mae,12.0345
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",val,macro_f1,0.8558
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",val,accuracy,0.8698
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",val,qwk,0.8677
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",val,recall_unsuitable,0.9424
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",val,recall_partial,0.8959
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",val,recall_suitable,0.6897
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",val,score_mae,13.067
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_seen,macro_f1,0.8514
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_seen,accuracy,0.8576
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_seen,qwk,0.8642
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_seen,recall_unsuitable,0.9406
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_seen,recall_partial,0.8675
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_seen,recall_suitable,0.704
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_seen,score_mae,13.0944
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_unseen,macro_f1,0.8302
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_unseen,accuracy,0.8547
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_unseen,qwk,0.8415
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_unseen,recall_unsuitable,0.919
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_unseen,recall_partial,0.897
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_unseen,recall_suitable,0.6063
+"Random Forest (ordinal), ML only",final,"Random Forest (ordinal), ML only","{""min_samples_leaf"": 1}",test_unseen,score_mae,12.0548
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",val,macro_f1,0.9701
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",val,accuracy,0.967
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",val,qwk,0.9687
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_unsuitable,0.9895
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_partial,0.9368
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_suitable,1.0
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",val,score_mae,18.7306
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,macro_f1,0.9543
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,accuracy,0.9497
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,qwk,0.955
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,recall_unsuitable,0.9901
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,recall_partial,0.9076
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,recall_suitable,0.968
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,score_mae,18.5427
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,macro_f1,0.9403
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,accuracy,0.9352
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,qwk,0.9353
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,recall_unsuitable,0.9825
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,recall_partial,0.9003
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,recall_suitable,0.9321
+HistGradientBoosting (ordinal),final,HistGradientBoosting (ordinal),"{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,score_mae,17.4141
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",val,macro_f1,0.9619
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",val,accuracy,0.9601
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",val,qwk,0.9624
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_unsuitable,0.9895
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_partial,0.9219
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",val,recall_suitable,1.0
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",val,score_mae,18.8128
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,macro_f1,0.9446
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,accuracy,0.941
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,qwk,0.9476
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,recall_unsuitable,0.9851
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,recall_partial,0.8916
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,recall_suitable,0.968
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_seen,score_mae,18.6814
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,macro_f1,0.9343
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,accuracy,0.9289
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,qwk,0.929
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,recall_unsuitable,0.9694
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,recall_partial,0.897
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,recall_suitable,0.9321
+"HistGradientBoosting (ordinal), ML only",final,"HistGradientBoosting (ordinal), ML only","{""learning_rate"": 0.1, ""max_depth"": 3}",test_unseen,score_mae,17.4523
+leakage,experiment,13 engineered features + HGB (ordinal),"{""split"": ""random KFold""}",cv5,macro_f1,0.9456
+leakage,experiment,13 engineered features + HGB (ordinal),"{""split"": ""random KFold""}",cv5,std,0.0093
+leakage,experiment,raw TF-IDF text + Random Forest,"{""split"": ""random KFold""}",cv5,macro_f1,0.5837
+leakage,experiment,raw TF-IDF text + Random Forest,"{""split"": ""random KFold""}",cv5,std,0.0163
+leakage,experiment,13 engineered features + HGB (ordinal),"{""split"": ""grouped by JD""}",cv5,macro_f1,0.9465
+leakage,experiment,13 engineered features + HGB (ordinal),"{""split"": ""grouped by JD""}",cv5,std,0.0105
+leakage,experiment,raw TF-IDF text + Random Forest,"{""split"": ""grouped by JD""}",cv5,macro_f1,0.5753
+leakage,experiment,raw TF-IDF text + Random Forest,"{""split"": ""grouped by JD""}",cv5,std,0.0144
+leakage_checks,experiment,"noise ceiling (noise-free rubric, true structure)",{},cv5,macro_f1,0.979
+leakage_checks,experiment,honest model (grouped CV),{},cv5,macro_f1,0.947
+leakage_checks,experiment,model + accidentally leaked 'score' column,{},cv5,macro_f1,1.0
+leakage_checks,experiment,labels shuffled in training (must be ~chance),{},cv5,macro_f1,0.323
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",val,macro_f1,0.9619
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",val,accuracy,0.9601
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",val,qwk,0.9624
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",val,recall_unsuitable,0.9895
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",val,recall_partial,0.9219
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",val,recall_suitable,1.0
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",test_unseen,macro_f1,0.9343
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",test_unseen,accuracy,0.9289
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",test_unseen,qwk,0.929
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.9694
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",test_unseen,recall_partial,0.897
+ablation,experiment,ALL 13 features (final),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.9321
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",val,macro_f1,0.9604
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",val,accuracy,0.9583
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",val,qwk,0.9608
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",val,recall_unsuitable,0.9895
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",val,recall_partial,0.9182
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",val,recall_suitable,1.0
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",test_unseen,macro_f1,0.9333
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",test_unseen,accuracy,0.9281
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",test_unseen,qwk,0.9281
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.9584
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",test_unseen,recall_partial,0.902
+ablation,experiment,final + n_skills (dropped shortcut),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.9367
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",val,macro_f1,0.956
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",val,accuracy,0.9531
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",val,qwk,0.956
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",val,recall_unsuitable,0.9843
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",val,recall_partial,0.9108
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",val,recall_suitable,1.0
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",test_unseen,macro_f1,0.9379
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",test_unseen,accuracy,0.9328
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",test_unseen,qwk,0.9327
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.9694
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",test_unseen,recall_partial,0.9053
+ablation,experiment,final + evidence_ratio (dropped),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.9321
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",val,macro_f1,0.6211
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",val,accuracy,0.6233
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",val,qwk,0.6371
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",val,recall_unsuitable,0.8325
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",val,recall_partial,0.4796
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",val,recall_suitable,0.6121
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",test_unseen,macro_f1,0.6552
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",test_unseen,accuracy,0.6539
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",test_unseen,qwk,0.6297
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.6368
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",test_unseen,recall_partial,0.603
+ablation,experiment,remove mandatory (4),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.8281
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",val,macro_f1,0.953
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",val,accuracy,0.9497
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",val,qwk,0.9527
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",val,recall_unsuitable,0.9843
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",val,recall_partial,0.9071
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",val,recall_suitable,0.9914
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",test_unseen,macro_f1,0.932
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",test_unseen,accuracy,0.925
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",test_unseen,qwk,0.9251
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.9606
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",test_unseen,recall_partial,0.8937
+ablation,experiment,remove preferred (2),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.9367
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",val,macro_f1,0.8667
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",val,accuracy,0.8611
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",val,qwk,0.8769
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",val,recall_unsuitable,0.9634
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",val,recall_partial,0.7398
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",val,recall_suitable,0.9741
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",test_unseen,macro_f1,0.6987
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",test_unseen,accuracy,0.757
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",test_unseen,qwk,0.733
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.9409
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",test_unseen,recall_partial,0.7625
+ablation,experiment,remove experience (3),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.362
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",val,macro_f1,0.9163
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",val,accuracy,0.9167
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",val,qwk,0.9246
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",val,recall_unsuitable,0.9895
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",val,recall_partial,0.8327
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",val,recall_suitable,0.9914
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",test_unseen,macro_f1,0.9095
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",test_unseen,accuracy,0.9094
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",test_unseen,qwk,0.9105
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.9519
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",test_unseen,recall_partial,0.8738
+ablation,experiment,remove education (3),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.9186
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",val,macro_f1,0.9575
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",val,accuracy,0.9549
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",val,qwk,0.9577
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",val,recall_unsuitable,0.9895
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",val,recall_partial,0.9108
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",val,recall_suitable,1.0
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",test_unseen,macro_f1,0.928
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",test_unseen,accuracy,0.9203
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",test_unseen,qwk,0.9231
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.9847
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",test_unseen,recall_partial,0.8488
+ablation,experiment,remove tfidf_sim,"{""family"": ""hgb""}",test_unseen,recall_suitable,0.9819
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",val,macro_f1,0.5251
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",val,accuracy,0.5226
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",val,qwk,0.4882
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",val,recall_unsuitable,0.712
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",val,recall_partial,0.3903
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",val,recall_suitable,0.5172
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",test_unseen,macro_f1,0.5588
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",test_unseen,accuracy,0.5617
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",test_unseen,qwk,0.5637
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.7615
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",test_unseen,recall_partial,0.392
+ablation,experiment,ONLY n_skills,"{""family"": ""hgb""}",test_unseen,recall_suitable,0.6109
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",val,macro_f1,0.4839
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",val,accuracy,0.6007
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",val,qwk,0.42
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",val,recall_unsuitable,0.712
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",val,recall_partial,0.7509
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",val,recall_suitable,0.069
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",test_unseen,macro_f1,0.4157
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",test_unseen,accuracy,0.5945
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",test_unseen,qwk,0.3393
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.4004
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",test_unseen,recall_partial,0.9601
+ablation,experiment,ONLY tfidf_sim,"{""family"": ""hgb""}",test_unseen,recall_suitable,0.0
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",val,macro_f1,0.8155
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",val,accuracy,0.8142
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",val,qwk,0.8446
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",val,recall_unsuitable,0.9791
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",val,recall_partial,0.6245
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",val,recall_suitable,0.9828
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",test_unseen,macro_f1,0.8075
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",test_unseen,accuracy,0.8078
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",test_unseen,qwk,0.8268
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",test_unseen,recall_unsuitable,0.93
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",test_unseen,recall_partial,0.6595
+ablation,experiment,ONLY mandatory (4),"{""family"": ""hgb""}",test_unseen,recall_suitable,0.9593
+bootstrap,experiment,HGB (selected),{},val,diff_vs_hand_mean,-0.0113
+bootstrap,experiment,HGB (selected),{},val,diff_lo,-0.0243
+bootstrap,experiment,HGB (selected),{},val,diff_hi,0.0006
+bootstrap,experiment,HGB (selected),{},test_seen,diff_vs_hand_mean,-0.0266
+bootstrap,experiment,HGB (selected),{},test_seen,diff_lo,-0.0443
+bootstrap,experiment,HGB (selected),{},test_seen,diff_hi,-0.0106
+bootstrap,experiment,HGB (selected),{},test_unseen,diff_vs_hand_mean,-0.0201
+bootstrap,experiment,HGB (selected),{},test_unseen,diff_lo,-0.035
+bootstrap,experiment,HGB (selected),{},test_unseen,diff_hi,-0.0054
+step4,H3H4,hgb with tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 13}",pooled,bias_unknown_exp,-4.1448
+step4,H3H4,hgb with tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 13}",pooled,err_unknown_exp,0.1042
+step4,H3H4,hgb with tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 13}",pooled,bias_known,-1.1027
+step4,H3H4,hgb with tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 13}",pooled,total_errors,91.0
+step4,H3H4,hgb no tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 12}",pooled,bias_unknown_exp,-3.3667
+step4,H3H4,hgb no tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 12}",pooled,err_unknown_exp,0.1146
+step4,H3H4,hgb no tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 12}",pooled,bias_known,-0.4466
+step4,H3H4,hgb no tfidf_sim,"{""depth"": 4, ""family"": ""hgb"", ""lr"": 0.05, ""n_features"": 12}",pooled,total_errors,87.0
+step4,H3H4,linear with tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 13}",pooled,bias_unknown_exp,-0.413
+step4,H3H4,linear with tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 13}",pooled,err_unknown_exp,0.1146
+step4,H3H4,linear with tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 13}",pooled,bias_known,-1.2737
+step4,H3H4,linear with tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 13}",pooled,total_errors,87.0
+step4,H3H4,linear no tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 12}",pooled,bias_unknown_exp,-0.413
+step4,H3H4,linear no tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 12}",pooled,err_unknown_exp,0.1146
+step4,H3H4,linear no tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 12}",pooled,bias_known,-1.2737
+step4,H3H4,linear no tfidf_sim,"{""depth"": 0, ""family"": ""linear"", ""lr"": 0.0, ""n_features"": 12}",pooled,total_errors,87.0
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},val,macro_f1,0.9701
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},val,accuracy,0.967
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},val,qwk,0.9687
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},val,recall_unsuitable,0.9895
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},val,recall_partial,0.9368
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},val,recall_suitable,1.0
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},val,score_mae,18.7306
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_seen,macro_f1,0.9543
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_seen,accuracy,0.9497
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_seen,qwk,0.955
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_seen,recall_unsuitable,0.9901
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_seen,recall_partial,0.9076
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_seen,recall_suitable,0.968
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_seen,score_mae,18.5427
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_unseen,macro_f1,0.9403
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_unseen,accuracy,0.9352
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_unseen,qwk,0.9353
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_unseen,recall_unsuitable,0.9825
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_unseen,recall_partial,0.9003
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_unseen,recall_suitable,0.9321
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},test_unseen,score_mae,17.4141
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},fresh(seed43),macro_f1,0.9472
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},fresh(seed43),accuracy,0.942
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},fresh(seed43),qwk,0.9478
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},fresh(seed43),recall_unsuitable,0.9804
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},fresh(seed43),recall_partial,0.8968
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},fresh(seed43),recall_suitable,0.9718
+step4,improvement,"S0 Step-3 system: 50*(p1+p2), thresholds 40/70",{},fresh(seed43),score_mae,17.7518
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",val,macro_f1,0.9695
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",val,accuracy,0.967
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",val,qwk,0.9686
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",val,recall_unsuitable,0.9791
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",val,recall_partial,0.9442
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",val,recall_suitable,1.0
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",val,score_mae,15.6823
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_seen,macro_f1,0.9666
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_seen,accuracy,0.9635
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_seen,qwk,0.9673
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_seen,recall_unsuitable,0.9851
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_seen,recall_partial,0.9357
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_seen,recall_suitable,0.984
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_seen,score_mae,15.7726
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_unseen,macro_f1,0.9544
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_unseen,accuracy,0.9492
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_unseen,qwk,0.9489
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_unseen,recall_unsuitable,0.9453
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_unseen,recall_partial,0.9419
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_unseen,recall_suitable,0.9774
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",test_unseen,score_mae,14.7642
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",fresh(seed43),macro_f1,0.9628
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",fresh(seed43),accuracy,0.9586
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",fresh(seed43),qwk,0.9624
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",fresh(seed43),recall_unsuitable,0.9624
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",fresh(seed43),recall_partial,0.9366
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",fresh(seed43),recall_suitable,0.9973
+step4,improvement,H1 re-mapped score (knots tuned on train OOF),"{""t1"": 26.0, ""t2"": 55.0}",fresh(seed43),score_mae,15.1191
+step4,improvement,H2 regression head (selected on val),{},val,macro_f1,0.9804
+step4,improvement,H2 regression head (selected on val),{},val,accuracy,0.9792
+step4,improvement,H2 regression head (selected on val),{},val,qwk,0.9799
+step4,improvement,H2 regression head (selected on val),{},val,recall_unsuitable,0.9738
+step4,improvement,H2 regression head (selected on val),{},val,recall_partial,0.974
+step4,improvement,H2 regression head (selected on val),{},val,recall_suitable,1.0
+step4,improvement,H2 regression head (selected on val),{},val,score_mae,3.7981
+step4,improvement,H2 regression head (selected on val),{},test_seen,macro_f1,0.9696
+step4,improvement,H2 regression head (selected on val),{},test_seen,accuracy,0.967
+step4,improvement,H2 regression head (selected on val),{},test_seen,qwk,0.9701
+step4,improvement,H2 regression head (selected on val),{},test_seen,recall_unsuitable,0.9703
+step4,improvement,H2 regression head (selected on val),{},test_seen,recall_partial,0.9558
+step4,improvement,H2 regression head (selected on val),{},test_seen,recall_suitable,0.984
+step4,improvement,H2 regression head (selected on val),{},test_seen,score_mae,4.1014
+step4,improvement,H2 regression head (selected on val),{},test_unseen,macro_f1,0.9617
+step4,improvement,H2 regression head (selected on val),{},test_unseen,accuracy,0.9563
+step4,improvement,H2 regression head (selected on val),{},test_unseen,qwk,0.956
+step4,improvement,H2 regression head (selected on val),{},test_unseen,recall_unsuitable,0.9387
+step4,improvement,H2 regression head (selected on val),{},test_unseen,recall_partial,0.9535
+step4,improvement,H2 regression head (selected on val),{},test_unseen,recall_suitable,1.0
+step4,improvement,H2 regression head (selected on val),{},test_unseen,score_mae,3.9342
+step4,improvement,H2 regression head (selected on val),{},fresh(seed43),macro_f1,0.9661
+step4,improvement,H2 regression head (selected on val),{},fresh(seed43),accuracy,0.9625
+step4,improvement,H2 regression head (selected on val),{},fresh(seed43),qwk,0.9657
+step4,improvement,H2 regression head (selected on val),{},fresh(seed43),recall_unsuitable,0.9473
+step4,improvement,H2 regression head (selected on val),{},fresh(seed43),recall_partial,0.9571
+step4,improvement,H2 regression head (selected on val),{},fresh(seed43),recall_suitable,0.9982
+step4,improvement,H2 regression head (selected on val),{},fresh(seed43),score_mae,4.0195
+step4,improvement,reference: hand formula (rubric on parsed data),{},val,macro_f1,0.9814
+step4,improvement,reference: hand formula (rubric on parsed data),{},val,accuracy,0.9809
+step4,improvement,reference: hand formula (rubric on parsed data),{},val,qwk,0.9816
+step4,improvement,reference: hand formula (rubric on parsed data),{},val,recall_unsuitable,0.9738
+step4,improvement,reference: hand formula (rubric on parsed data),{},val,recall_partial,0.9777
+step4,improvement,reference: hand formula (rubric on parsed data),{},val,recall_suitable,1.0
+step4,improvement,reference: hand formula (rubric on parsed data),{},val,score_mae,2.937
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_seen,macro_f1,0.981
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_seen,accuracy,0.9792
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_seen,qwk,0.9811
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_seen,recall_unsuitable,0.9752
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_seen,recall_partial,0.9719
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_seen,recall_suitable,1.0
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_seen,score_mae,3.254
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_unseen,macro_f1,0.96
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_unseen,accuracy,0.9547
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_unseen,qwk,0.9544
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_unseen,recall_unsuitable,0.9365
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_unseen,recall_partial,0.9535
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_unseen,recall_suitable,0.9955
+step4,improvement,reference: hand formula (rubric on parsed data),{},test_unseen,score_mae,3.3103
+step4,improvement,reference: hand formula (rubric on parsed data),{},fresh(seed43),macro_f1,0.9667
+step4,improvement,reference: hand formula (rubric on parsed data),{},fresh(seed43),accuracy,0.9633
+step4,improvement,reference: hand formula (rubric on parsed data),{},fresh(seed43),qwk,0.9663
+step4,improvement,reference: hand formula (rubric on parsed data),{},fresh(seed43),recall_unsuitable,0.9467
+step4,improvement,reference: hand formula (rubric on parsed data),{},fresh(seed43),recall_partial,0.9607
+step4,improvement,reference: hand formula (rubric on parsed data),{},fresh(seed43),recall_suitable,0.9954
+step4,improvement,reference: hand formula (rubric on parsed data),{},fresh(seed43),score_mae,3.2874
+step4,bootstrap,H2 - S0,{},val,mean,0.0103
+step4,bootstrap,H2 - S0,{},val,lo,-0.0001
+step4,bootstrap,H2 - S0,{},val,hi,0.0217
+step4,bootstrap,H2 - hand formula,{},val,mean,-0.001
+step4,bootstrap,H2 - hand formula,{},val,lo,-0.0071
+step4,bootstrap,H2 - hand formula,{},val,hi,0.0046
+step4,bootstrap,H2 - S0,{},test_seen,mean,0.0153
+step4,bootstrap,H2 - S0,{},test_seen,lo,0.0027
+step4,bootstrap,H2 - S0,{},test_seen,hi,0.0286
+step4,bootstrap,H2 - hand formula,{},test_seen,mean,-0.0113
+step4,bootstrap,H2 - hand formula,{},test_seen,lo,-0.0231
+step4,bootstrap,H2 - hand formula,{},test_seen,hi,-0.0019
+step4,bootstrap,H2 - S0,{},test_unseen,mean,0.0218
+step4,bootstrap,H2 - S0,{},test_unseen,lo,0.0077
+step4,bootstrap,H2 - S0,{},test_unseen,hi,0.0363
+step4,bootstrap,H2 - hand formula,{},test_unseen,mean,0.0017
+step4,bootstrap,H2 - hand formula,{},test_unseen,lo,-0.0019
+step4,bootstrap,H2 - hand formula,{},test_unseen,hi,0.0056
+behaviour,experiment,B1,{},test_sample,adding a required skill lowers score (violations),0.0
+behaviour,experiment,B1,{},test_sample,listing a required skill lowers score (violations),0.0
+behaviour,experiment,B2,{},test_sample,removing a proven skill raises score (violations),0.0
+behaviour,experiment,B3,{},test_sample,name/gender swap changes score,0.0
+behaviour,experiment,B4,{},test_sample,padding: mean |change| / max increase (points),0.0
+behaviour,experiment,B5,{},test_sample,stuffed weak resumes labelled Suitable,0.0
+behaviour,experiment,B6,{},test_sample,garbage inputs handled,64.0
+behaviour,experiment,B7,{},test_sample,label/score inconsistent or non-deterministic,0.0
